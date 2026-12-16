@@ -4,13 +4,13 @@
   "type": "module",
   "main": "dist/index.js",
   "dependencies": {
-    "@babel/parser": "^8.0.7",
-    "@babel/traverse": "^8.0.7",
+    "@babel/parser": "^8.1.7",
+    "@babel/traverse": "^8.1.7",
     "@babel/types": "^8.0.6",
     "magic-string": "^1.4.3",
     "jsonc-parser": "^3.3.1",
     "exceljs": "^4.4.0",
-    "fflate": "^0.8.3",
+    "fflate": "^0.8.4",
     "zod": "^4.6.7"
   },
   "bin": {
